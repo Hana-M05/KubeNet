@@ -1,0 +1,11 @@
+body { font-family: system-ui, sans-serif; background: #f4f6f8; margin: 0; color: #222; }
+main { max-width: 520px; margin: 40px auto; background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+h1 { margin-top: 0; font-size: 1.5rem; }
+form { display: flex; gap: 8px; margin-bottom: 16px; }
+input { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+button { padding: 8px 14px; border: 0; border-radius: 4px; background: #0b6bcb; color: #fff; cursor: pointer; }
+button.delete { background: #c62828; padding: 4px 10px; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #eee; }
+li small { color: #888; display: block; }
+.status { min-height: 1.2em; color: #c62828; font-size: .9rem; }

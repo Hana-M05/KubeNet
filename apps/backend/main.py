@@ -17,7 +17,8 @@ from models import Task
 APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
 log = logging.getLogger("uvicorn.error")
 
-app = FastAPI(title="KubeNet Task Manager API", version=APP_VERSION)
+# In main.py
+app = FastAPI(title="KubeNet Task Manager API", version=APP_VERSION, root_path="/api")
 
 # The browser calls this API from the frontend's origin, so CORS is required.
 app.add_middleware(
